@@ -117,7 +117,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pager{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;border-top:1px solid var(--rule);margin-top:clamp(48px,8vw,96px);padding-block:28px clamp(32px,5vw,56px)}
 .pager a{display:grid;gap:4px;text-decoration:none;min-height:44px;transition:color .2s}
 .pager a.next{text-align:right;justify-items:end;grid-column:2}
-.pager small{font:500 12px var(--mono);letter-spacing:.12em;color:var(--ink-soft)}
 .pager b{font-family:var(--display);font-size:clamp(20px,2.6vw,30px);display:inline-flex;align-items:center;gap:10px}
 .pager svg{width:22px;height:22px;transition:transform .25s}
 .pager a:hover{color:var(--brick)}
@@ -533,8 +532,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     </section>
 
     <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/"><small>上一頁</small><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>首頁</b></a>
-      <a class="next" href="#/route"><small>下一頁</small><b>路線地圖<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="prev" href="#/"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>首頁</b></a>
+      <a class="next" href="#/route"><b>路線地圖<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
@@ -592,8 +591,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     <p class="map-note">第四間合作老店洽談中，確定後會在這裡和 IG 公布。</p>
 
     <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/play"><small>上一頁</small><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>玩法</b></a>
-      <a class="next" href="#/quiz"><small>下一頁</small><b>探索者測驗<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="prev" href="#/play"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>玩法</b></a>
+      <a class="next" href="#/quiz"><b>探索者測驗<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
@@ -611,8 +610,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     <div class="quiz" id="quizBox"></div>
 
     <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/route"><small>上一頁</small><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>路線地圖</b></a>
-      <a class="next" href="#/box"><small>下一頁</small><b>禮盒內容<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="prev" href="#/route"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>路線地圖</b></a>
+      <a class="next" href="#/box"><b>禮盒內容<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
@@ -683,8 +682,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     </section>
 
     <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/quiz"><small>上一頁</small><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>探索者測驗</b></a>
-      <a class="next" href="#/about"><small>下一頁</small><b>關於我們<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="prev" href="#/quiz"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>探索者測驗</b></a>
+      <a class="next" href="#/about"><b>關於我們<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
@@ -742,8 +741,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
 
 
     <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/box"><small>上一頁</small><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>禮盒內容</b></a>
-      <a class="next" href="#/survey"><small>下一頁</small><b>填問卷<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="prev" href="#/box"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>禮盒內容</b></a>
+      <a class="next" href="#/survey"><b>填問卷<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
@@ -762,8 +761,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     <iframe class="survey-frame" id="surveyFrame" title="舊巷尋跡市場需求調查問卷" data-src="https://docs.google.com/forms/d/e/1FAIpQLSds04nkD4ieQaX-r-BIWhW-h0sMKvM0bv3lGBooMr0mlWntfg/viewform?embedded=true" loading="lazy"></iframe>
 
     <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/about"><small>上一頁</small><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>關於我們</b></a>
-      <a class="next" href="#/"><small>回到</small><b>首頁<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="prev" href="#/about"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>關於我們</b></a>
+      <a class="next" href="#/"><b>首頁<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
