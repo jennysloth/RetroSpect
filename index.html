@@ -225,8 +225,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .pc-done{position:absolute;left:50%;top:50%;z-index:8;transform:translate(-50%,-50%) rotate(-12deg);border:3px solid var(--pin);color:var(--pin);font:900 20px var(--display);padding:6px 16px;border-radius:8px;background:rgba(252,247,239,.85);opacity:0;pointer-events:none}
 .pc-done.show{animation:done .6s cubic-bezier(.2,.9,.3,1.4) forwards}
 @keyframes done{0%{opacity:0;transform:translate(-50%,-50%) rotate(-12deg) scale(1.6)}100%{opacity:1;transform:translate(-50%,-50%) rotate(-12deg) scale(1)}}
-.stations{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
-@media (max-width:560px){.stations{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stations{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+@media (max-width:480px){.stations{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .st{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center;text-align:left;padding:8px 10px;min-height:52px;border-radius:999px;border:0;background:transparent;color:var(--ink);font:inherit;cursor:pointer;min-width:0;transition:background .2s,transform .15s}
 .st:hover{background:color-mix(in srgb,var(--c) 8%,transparent)}
 .st:active{transform:scale(.97)}
@@ -403,7 +403,7 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
         <div class="eyebrow">台中舊城・舊巷故事探索盒</div>
         <h1 tabindex="-1"><span class="keep">老派浪漫，</span><br><span class="keep"><span class="over">一盒</span>帶著走。</span></h1>
         <div class="facts">
-          <div><b>5 站</b><small>合作老店</small></div>
+          <div><b>4 站</b><small>合作老店</small></div>
           <div><b>約半天</b><small>自己決定步調</small></div>
           <div><b>30 秒</b><small>長輩原聲</small></div>
         </div>
@@ -418,8 +418,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
 
   <div class="ticker" aria-hidden="true">
     <div class="track">
-      <span>老派浪漫</span><span>青草老店・洽談中</span><span>鋼筆老店・洽談中</span><span>太陽餅・陳允寶泉</span><span>布行・洽談中</span><span>手藝老店・洽談中</span><span>免預約・免湊團</span><span>30 秒長輩原聲</span><span>蓋滿四枚章</span>
-      <span>老派浪漫</span><span>青草老店・洽談中</span><span>鋼筆老店・洽談中</span><span>太陽餅・陳允寶泉</span><span>布行・洽談中</span><span>手藝老店・洽談中</span><span>免預約・免湊團</span><span>30 秒長輩原聲</span><span>蓋滿四枚章</span>
+      <span>老派浪漫</span><span>太陽餅・陳允寶泉</span><span>另外三站・洽談中</span><span>免預約・免湊團</span><span>30 秒長輩原聲</span><span>蓋滿四枚章</span>
+      <span>老派浪漫</span><span>太陽餅・陳允寶泉</span><span>另外三站・洽談中</span><span>免預約・免湊團</span><span>30 秒長輩原聲</span><span>蓋滿四枚章</span>
     </div>
   </div>
 
@@ -427,7 +427,7 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     <div class="wrap reveal">
       <div class="mq"><blockquote><span class="keep">年輕人不是不愛老店，</span><br><span class="keep">只是少了一個</span><span class="keep"><em>走進去</em>的理由。</span></blockquote></div>
       <div class="body">
-        <p>青草店、鋼筆行、太陽餅、布行、手藝材料行，很多人經過，很少人走進去。</p>
+        <p>老餅舖、材料行、老布行，很多人經過，很少人走進去。</p>
         <p>我們說的老派浪漫，是老店「把一件事做很久的深情」。舊巷尋跡帶你走進去，聽故事、蓋印章、帶走小樣。</p>
       </div>
     </div>
@@ -473,13 +473,13 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
       <div class="head reveal">
         <div class="eyebrow">互動一・試蓋看看</div>
         <h2 class="h2" id="tryTitle">每走一站，明信片多一層顏色</h2>
-        <p class="muted">點五間老店，親手蓋出一張台中舊城。</p>
+        <p class="muted">點四站老店，親手蓋出一張台中舊城。</p>
         <div class="progress" id="progress" aria-hidden="true">
-          <i style="--c:var(--olive)"></i><i style="--c:var(--umber)"></i><i style="--c:var(--gold-ink)"></i><i style="--c:var(--brick)"></i><i style="--c:var(--indigo)"></i>
+          <i style="--c:var(--olive)"></i><i style="--c:var(--gold-ink)"></i><i style="--c:var(--brick)"></i><i style="--c:var(--umber)"></i>
         </div>
       </div>
       <div class="postcard-wrap reveal">
-        <div class="postcard" id="postcard" role="img" aria-label="疊色印章明信片：每走訪一間老店蓋上一層顏色，五層疊合成台中舊城街景插畫">
+        <div class="postcard" id="postcard" role="img" aria-label="疊色印章明信片：每走訪一間老店蓋上一層顏色，四層疊合成台中舊城街景插畫">
         <div class="pc-empty" id="pcEmpty">這是一張空白明信片<br>點下方的店家，蓋上第一枚章</div>
         <svg viewBox="0 0 300 200" aria-hidden="true">
           <g class="layer off" data-layer="cake" fill="#E8B947">
@@ -502,12 +502,6 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
             <path d="M204 92 H264 V160 H246 V128 A12 12 0 0 0 222 128 V160 H204Z"/>
             <ellipse cx="92" cy="106" rx="5" ry="7"/><ellipse cx="146" cy="106" rx="5" ry="7"/>
           </g>
-          <g class="layer off" data-layer="craft" fill="#3E5C76">
-            <path d="M44 72 Q116 88 192 72" fill="none" stroke="#3E5C76" stroke-width="1.4"/>
-            <path d="M58 76 l8 1.6 l-5 8Z M78 79 l8 1 l-5 8Z M98 81 l8 .4 l-5 8Z M118 81.5 l8 -.2 l-4 8Z M138 81 l8 -.6 l-4 8Z M158 79 l8 -1.2 l-3 8Z M176 76.5 l8 -1.6 l-3 8Z"/>
-            <rect x="204" y="118" width="60" height="6"/>
-            <rect x="0" y="186" width="300" height="3" opacity=".6"/>
-          </g>
           <g class="layer off" data-layer="press" fill="none" stroke="#4A2C1C" stroke-width="1.6" stroke-linecap="round">
             <path d="M48 78 H188 V160 M48 78 V160 M40 78 L118 62 L196 78"/>
             <path d="M204 92 V160 H264 V92 M200 92 L234 82 L268 92"/>
@@ -523,15 +517,14 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
             </g>
           </g>
         </svg>
-        <span class="pc-count" id="pcCount">0 / 5 枚</span>
+        <span class="pc-count" id="pcCount">0 / 4 枚</span>
         <span class="pc-done" id="pcDone">集章完成</span>
       </div>
         <div class="stations" role="group" aria-label="選擇要蓋章的店家">
-        <button type="button" class="st" style="--c:var(--olive)" data-for="herb" aria-pressed="false"><span class="dot"></span><b>青草</b><small>洽談中</small></button>
-        <button type="button" class="st" style="--c:var(--umber)" data-for="press" aria-pressed="false"><span class="dot"></span><b>鋼筆</b><small>洽談中</small></button>
+        <button type="button" class="st" style="--c:var(--olive)" data-for="herb" aria-pressed="false"><span class="dot"></span><b>第一站</b><small>洽談中</small></button>
         <button type="button" class="st" style="--c:var(--gold-ink)" data-for="cake" aria-pressed="false"><span class="dot"></span><b>太陽餅</b><small>陳允寶泉</small></button>
-        <button type="button" class="st" style="--c:var(--brick)" data-for="wood" aria-pressed="false"><span class="dot"></span><b>布行</b><small>洽談中</small></button>
-        <button type="button" class="st" style="--c:var(--indigo)" data-for="craft" aria-pressed="false"><span class="dot"></span><b>手藝</b><small>洽談中</small></button>
+        <button type="button" class="st" style="--c:var(--brick)" data-for="wood" aria-pressed="false"><span class="dot"></span><b>第三站</b><small>洽談中</small></button>
+        <button type="button" class="st" style="--c:var(--umber)" data-for="press" aria-pressed="false"><span class="dot"></span><b>第四站</b><small>洽談中</small></button>
       </div>
       <div class="pc-tools">
         <button type="button" class="linkbtn" id="autoStamp">幫我一次蓋完</button>
@@ -554,7 +547,7 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
       <span class="no">02 ／ 05</span>
       <div class="eyebrow">互動二・路線地圖</div>
       <h1 tabindex="-1">點地圖上的老店，先認識它們</h1>
-      <p class="muted">五間老店串成一條固定路線，每間店是故事的一章，照任務卡一站一站走。</p>
+      <p class="muted">四間老店串成一條固定路線，每間店是故事的一章，照任務卡一站一站走。</p>
       <span class="ghost-glyph" aria-hidden="true">路</span>
     </header>
     <div class="map-grid reveal">
@@ -579,26 +572,25 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
           </circle>
           <text x="300" y="168" font-size="11" fill="#5F7C64" font-family="Noto Sans TC, sans-serif" text-anchor="middle">綠川</text>
         </svg>
-        <button type="button" class="pin" style="--c:#56662F;left:20%;top:65%" data-shop="0" aria-pressed="true"><span class="bubble"><b>草</b></span><span class="tag">第一站・洽談中</span></button>
-        <button type="button" class="pin" style="--c:#5B3A26;left:30%;top:46%" data-shop="1" aria-pressed="false"><span class="bubble"><b>筆</b></span><span class="tag">第二站・洽談中</span></button>
-        <button type="button" class="pin" style="--c:#C48A12;left:50%;top:28%" data-shop="2" aria-pressed="false"><span class="bubble"><b>餅</b></span><span class="tag">陳允寶泉</span></button>
-        <button type="button" class="pin" style="--c:#A4472B;left:70%;top:37.5%" data-shop="3" aria-pressed="false"><span class="bubble"><b>布</b></span><span class="tag">第四站・洽談中</span></button>
-        <button type="button" class="pin" style="--c:#3E5C76;left:78.3%;top:75%" data-shop="4" aria-pressed="false"><span class="bubble"><b>藝</b></span><span class="tag">第五站・洽談中</span></button>
+        <button type="button" class="pin" style="--c:#56662F;left:20%;top:65%" data-shop="0" aria-pressed="true"><span class="bubble"><b>壹</b></span><span class="tag">第一站・洽談中</span></button>
+        <button type="button" class="pin" style="--c:#C48A12;left:41.6%;top:30%" data-shop="1" aria-pressed="false"><span class="bubble"><b>餅</b></span><span class="tag">陳允寶泉</span></button>
+        <button type="button" class="pin" style="--c:#A4472B;left:70%;top:37.5%" data-shop="2" aria-pressed="false"><span class="bubble"><b>參</b></span><span class="tag">第三站・洽談中</span></button>
+        <button type="button" class="pin" style="--c:#5B3A26;left:78.3%;top:75%" data-shop="3" aria-pressed="false"><span class="bubble"><b>肆</b></span><span class="tag">第四站・洽談中</span></button>
         <span class="map-legend">示意地圖・實際位置以禮盒內地圖為準</span>
       </div>
       <article class="detail" id="detail" aria-live="polite">
-        <span class="glyph" id="dGlyph" aria-hidden="true">草</span>
+        <span class="glyph" id="dGlyph" aria-hidden="true">壹</span>
         <span class="stop" id="dStop">第一站・老屋綠章</span>
-        <h2 id="dName">青草老店（洽談中）</h2>
-        <p id="dText">一間賣青草的老店，整排青草各有各的用途。聽長輩說老台中人怎麼用青草照顧身體，再從店裡找出故事缺的那一塊。老屋綠章蓋下行道樹與屋瓦。</p>
-        <div class="meta" id="dMeta"><span>推薦好物：洗浴包、青草包</span><span>30 秒長輩原聲</span></div>
+        <h2 id="dName">第一站（洽談中）</h2>
+        <p id="dText">第一站的合作老店還在洽談中，會從青草、鋼筆、布行、手藝四間候選老店裡選出，確定後公布在這裡和 IG。</p>
+        <div class="meta" id="dMeta"><span>即將公布</span><span>30 秒長輩原聲</span></div>
         <div class="detail-nav">
           <button type="button" id="dPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>上一站</button>
           <button type="button" id="dNext">下一站<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         </div>
       </article>
     </div>
-    <p class="map-note">除了陳允寶泉，其他四間合作老店還在洽談中，確定後會在這裡和 IG 公布。</p>
+    <p class="map-note">第二站陳允寶泉已確定。第一、三、四站會從青草、鋼筆、布行、手藝四間候選老店裡選出三間，洽談完成後公布在這裡和 IG。</p>
 
     <nav class="pager" aria-label="換頁">
       <a class="prev" href="#/play"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>玩法</b></a>
@@ -632,12 +624,12 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     <header class="page-head" style="--c:var(--umber)">
       <span class="no">04 ／ 05</span>
       <div class="eyebrow">禮盒內容</div>
-      <h1 tabindex="-1">一盒，裝進五間老店</h1>
+      <h1 tabindex="-1">一盒，裝進四間老店</h1>
       <p class="muted">先嚐一口，再照路線走進每一間。</p>
       <span class="ghost-glyph" aria-hidden="true">盒</span>
     </header>
     <div class="offer-grid">
-      <div class="box reveal" role="img" aria-label="禮盒開箱示意圖：上層信封袋，下層五站老店好物">
+      <div class="box reveal" role="img" aria-label="禮盒開箱示意圖：上層信封袋，下層四宮格老店好物">
         <span class="tier">上層・信封袋</span>
         <div class="envelope">
           <ul>
@@ -647,13 +639,12 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
             <li>品牌故事語音導覽 QR Code</li>
           </ul>
         </div>
-        <span class="tier">下層・五站老店好物</span>
+        <span class="tier">下層・四宮格老店好物</span>
         <div class="quad">
-          <div class="cell" style="--k:#56662F"><b>洗浴包・青草包</b><small>青草老店・洽談中</small></div>
-          <div class="cell" style="--k:#5B3A26"><b>鋼筆</b><small>鋼筆老店・洽談中</small></div>
+          <div class="cell" style="--k:#56662F"><b>即將公布</b><small>第一站</small></div>
           <div class="cell" style="--k:#E8B947"><b>太陽餅</b><small>陳允寶泉</small></div>
-          <div class="cell" style="--k:#A4472B"><b>抹布</b><small>布行・洽談中</small></div>
-          <div class="cell" style="--k:#3E5C76"><b>DIY 材料包</b><small>手藝老店・洽談中</small></div>
+          <div class="cell" style="--k:#A4472B"><b>即將公布</b><small>第三站</small></div>
+          <div class="cell" style="--k:#5B3A26"><b>即將公布</b><small>第四站</small></div>
         </div>
       </div>
       <div class="reveal">
@@ -801,21 +792,18 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const SHOPS = [
-  { key:'herb', glyph:'草', name:'青草老店（洽談中）', stop:'第一站・老屋綠章', color:'#56662F',
-    text:'一間賣青草的老店，整排青草各有各的用途。聽長輩說老台中人怎麼用青草照顧身體，再從店裡找出故事缺的那一塊。老屋綠章蓋下行道樹與屋瓦。',
-    meta:['推薦好物：洗浴包、青草包','30 秒長輩原聲'] },
-  { key:'press', glyph:'筆', name:'鋼筆老店（洽談中）', stop:'第二站・印泥褐章', color:'#5B3A26',
-    text:'在老店裡試寫一支鋼筆，聽老闆說筆尖、墨水和修筆的老功夫。印泥褐章印上線稿與「臺中舊城」四個字，像用鋼筆替明信片描邊。',
-    meta:['推薦好物：鋼筆','30 秒長輩原聲'] },
-  { key:'cake', glyph:'餅', name:'陳允寶泉', stop:'第三站・銀杏黃章', color:'#C48A12',
+  { key:'herb', glyph:'壹', name:'第一站（洽談中）', stop:'第一站・老屋綠章', color:'#56662F',
+    text:'第一站的合作老店還在洽談中，會從青草、鋼筆、布行、手藝四間候選老店裡選出，確定後公布在這裡和 IG。',
+    meta:['即將公布','30 秒長輩原聲'] },
+  { key:'cake', glyph:'餅', name:'陳允寶泉', stop:'第二站・銀杏黃章', color:'#C48A12',
     text:'先在盒子裡嚐一口太陽餅，喜歡再進店帶一盒回家。聽完長輩的原聲，答案就藏在店裡的老招牌和老照片裡。銀杏黃章蓋下太陽與騎樓的光。',
     meta:['推薦好物：太陽餅','30 秒長輩原聲'] },
-  { key:'wood', glyph:'布', name:'布行（洽談中）', stop:'第四站・紅磚章', color:'#A4472B',
-    text:'一捲一捲的布疊到天花板，是老布行才有的風景。挑一條實用的抹布帶回家，紅磚章補上街屋與騎樓。',
-    meta:['推薦好物：抹布','30 秒長輩原聲'] },
-  { key:'craft', glyph:'藝', name:'手藝老店（洽談中）', stop:'第五站・藍染章', color:'#3E5C76',
-    text:'一間世代經營的手藝材料行，從早期的家庭手藝到現在的 DIY 創作都找得到。挑一包材料帶回家自己做，藍染章掛上街頭的三角旗，替明信片收尾。',
-    meta:['推薦好物：DIY 材料包','30 秒長輩原聲'] },
+  { key:'wood', glyph:'參', name:'第三站（洽談中）', stop:'第三站・紅磚章', color:'#A4472B',
+    text:'第三站的合作老店還在洽談中，會從青草、鋼筆、布行、手藝四間候選老店裡選出，確定後公布在這裡和 IG。',
+    meta:['即將公布','30 秒長輩原聲'] },
+  { key:'press', glyph:'肆', name:'第四站（洽談中）', stop:'第四站・印泥褐章', color:'#5B3A26',
+    text:'第四站的合作老店還在洽談中，會從青草、鋼筆、布行、手藝四間候選老店裡選出，確定後公布在這裡和 IG。印泥褐章會印上線稿與「臺中舊城」四個字，替明信片收尾。',
+    meta:['即將公布','30 秒長輩原聲'] },
 ];
 
 /* ---------- 小彩紙 ---------- */
@@ -928,7 +916,7 @@ const router = (() => {
   const empty = document.getElementById('pcEmpty');
   const done = document.getElementById('pcDone');
   const bars = [...document.querySelectorAll('#progress i')];
-  const order = ['herb','press','cake','wood','craft'];
+  const order = ['herb','cake','wood','press'];
   let wasFull = false;
   function refresh(){
     const on = btns.filter(b => b.getAttribute('aria-pressed') === 'true');
@@ -999,17 +987,17 @@ const router = (() => {
   const Q = [
     { t:'週末出門，你最先想到的是？', o:[['看職人現場做東西',0],['找一間在地老字號小吃',1],['買材料回家自己做點什麼',2],['散步曬太陽，慢慢逛老街',3]] },
     { t:'朋友最常怎麼形容你？', o:[['細節控，做事很講究',0],['走到哪吃到哪',1],['手很巧，什麼都想自己做',2],['生活很有自己的節奏',3]] },
-    { t:'離開舊城時，你最想帶走什麼？', o:[['一支可以寫很久的鋼筆',0],['一盒剛出爐的太陽餅',1],['一包可以自己做的手作材料',2],['一包帶著青草香的洗浴包',3]] },
+    { t:'離開舊城時，你最想帶走什麼？', o:[['一件老師傅親手做的小東西',0],['一盒剛出爐的太陽餅',1],['一包可以自己做的手作材料',2],['一張蓋滿章、寫給別人的明信片',3]] },
     { t:'走進一間老店，你第一眼注意到的是？', o:[['牆上的老照片和舊招牌',3],['滿牆五顏六色的線材和珠子',2],['櫃台後師傅那雙手',0],['剛出爐的甜甜香味',1]] },
     { t:'翻開你的手機相簿，最多的是？', o:[['餐點和小吃特寫',1],['天空、樹影和巷弄光線',3],['做東西的過程影片',0],['自己做好的手作成品',2]] },
     { t:'理想的半天行程長什麼樣子？', o:[['不趕時間，慢慢走、慢慢聽故事',3],['在一間店待久一點，看懂一門手藝',0],['挑好材料，回家繼續做',2],['邊走邊吃，一路吃到第三攤',1]] },
   ];
   /* fav：這條固定路線上最對味的一站（SHOPS 的位置）；null 表示亮點在明信片本身 */
   const R = [
-    { type:'職人控探索者', fav:1, hl:'第二站・鋼筆老店', desc:'你喜歡做工講究的東西。走到鋼筆老店那一站時放慢腳步，聽老闆聊筆尖和墨水，挑一支能寫很久的筆。' },
-    { type:'老派吃貨探索者', fav:2, hl:'第三站・陳允寶泉', desc:'對你來說，認識一座城最快的方式就是吃。路線上的陳允寶泉是你的主場，盒裡先嚐一口太陽餅，到店裡再把伴手禮買齊。' },
-    { type:'手作收藏家', fav:4, hl:'第五站・手藝老店', desc:'你喜歡自己動手，也在意留下來的東西好不好看。到了最後一站的手藝材料行，挑一包 DIY 材料帶回家，蓋滿章的明信片就是你最好看的收藏。' },
-    { type:'慢活散步派', fav:0, hl:'第一站・青草老店', desc:'你不趕行程，喜歡照自己的步調。第一站的青草老店最適合你，聞一聞青草香，帶一包洗浴包回家好好放鬆。' },
+    { type:'職人控探索者', fav:null, glyph:'職', color:'#A4472B', hl:'30 秒長輩原聲', desc:'你喜歡做工講究的東西。每一站都記得掃 QR Code，聽長輩用 30 秒說完一門老功夫，再從店裡找出故事缺的那一塊。' },
+    { type:'老派吃貨探索者', fav:1, hl:'第二站・陳允寶泉', desc:'對你來說，認識一座城最快的方式就是吃。路線上的陳允寶泉是你的主場，盒裡先嚐一口太陽餅，到店裡再把伴手禮買齊。' },
+    { type:'手作收藏家', fav:null, glyph:'藏', color:'#56662F', hl:'各站帶回家的老店好物', desc:'你喜歡自己動手，也在意留下來的東西好不好看。每一站都挑一樣好物帶回家，蓋滿章的明信片就是你最好看的收藏。' },
+    { type:'慢活散步派', fav:null, glyph:'印', color:'#5B3A26', hl:'疊色印章明信片', desc:'你不趕行程，喜歡照自己的步調。任務卡會帶你一站一站走完四間老店，你只要慢慢走、慢慢聽，看明信片一層一層變完整。' },
   ];
   const box = document.getElementById('quizBox');
   let step = 0, score = [0,0,0,0];
