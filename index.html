@@ -315,7 +315,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .cell b{font-size:15px}
 .cell small{font-size:12px;color:#5E4C3B;line-height:1.5}
 .quad .cell:last-child:nth-child(odd){grid-column:span 2}
-/* 售價調查中：上下兩條細線，不用框 */
+/* 售價：上下兩條細線，不用框 */
 .price-tbd{display:grid;gap:8px;padding-block:26px;border-block:1px solid var(--rule)}
 .price-tbd .kind{font:500 12px var(--mono);letter-spacing:.12em;color:var(--ink-soft)}
 .price-tbd b{font-family:var(--display);font-weight:900;font-size:clamp(30px,3.4vw,44px);line-height:1.1;color:var(--brick)}
@@ -353,18 +353,9 @@ td.us{font-weight:500;color:var(--ink)}
 .p-col li::before{content:"";width:9px;height:9px;margin-top:.65em;border-radius:50%;background:var(--c)}
 .p-col li b{color:var(--ink)}
 
-/* ---------- 問卷 ---------- */
+/* ---------- 選單按鈕 ---------- */
 .nav .cta{min-height:40px;padding:0 18px;font-size:14px}
 .nav .cta[aria-current="page"]{background:transparent;color:var(--brick);border-color:var(--brick)}
-/* Google 表單的高度量過：桌機約 4900px、手機約 6300px，留一點空間避免表單裡面又出現捲軸 */
-.survey-frame{display:block;width:100%;height:5000px;border:0;background:transparent}
-@media (max-width:900px){.survey-frame{height:5600px}}
-@media (max-width:640px){.survey-frame{height:6000px}}
-@media (max-width:420px){.survey-frame{height:6400px}}
-.survey-alt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-bottom:24px;font-size:14px;color:var(--ink-soft)}
-.survey-alt a{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ink);font-weight:700;text-underline-offset:3px}
-.survey-alt svg{width:16px;height:16px}
-
 /* ---------- 頁尾 ---------- */
 .burst{position:fixed;inset:0;pointer-events:none;z-index:20}
 footer{border-top:1px solid var(--rule);padding-block:28px;font-size:13px;color:var(--ink-soft)}
@@ -389,9 +380,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
       <li><a href="#/quiz">探索者測驗</a></li>
       <li><a href="#/box">禮盒內容</a></li>
       <li><a href="#/about">關於我們</a></li>
-      <li><a href="play/">線上遊玩</a></li>
     </ul>
-    <a class="btn brick cta" href="#/survey">填問卷</a>
+    <a class="btn brick cta" href="play/">線上遊玩</a>
   </div>
 </nav>
 
@@ -671,8 +661,8 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
       <div class="reveal">
         <div class="price-tbd">
           <span class="kind">PRICE</span>
-          <b>售價調查中</b>
-          <p>多少錢才合理？<a href="#/survey">填問卷告訴我們</a></p>
+          <b>NT$ 399</b>
+          <p>一盒四間老店小樣、任務卡和疊色印章明信片。</p>
         </div>
         <ul class="perks">
           <li><span><b>先嚐再出發</b></span></li>
@@ -765,27 +755,7 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
 
     <nav class="pager" aria-label="換頁">
       <a class="prev" href="#/box"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>禮盒內容</b></a>
-      <a class="next" href="#/survey"><b>填問卷<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
-    </nav>
-  </div>
-</div>
-
-<!-- ==================== 問卷 ==================== -->
-<div class="page" data-page="survey">
-  <div class="wrap">
-    <header class="page-head" style="--c:var(--brick)">
-      <span class="no">SURVEY</span>
-      <div class="eyebrow">市場需求調查</div>
-      <h1 tabindex="-1">幫我們做出更好的禮盒</h1>
-      <p class="muted">前 80 名填完送 NT$50 超商禮券。</p>
-      <span class="ghost-glyph" aria-hidden="true">問</span>
-    </header>
-    <p class="survey-alt">表單沒有出現，或想用完整畫面填寫？<a href="https://forms.gle/AGHbzhnYYENc17Ex9" target="_blank" rel="noopener noreferrer">在新分頁開啟問卷<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
-    <iframe class="survey-frame" id="surveyFrame" title="舊巷尋跡市場需求調查問卷" data-src="https://docs.google.com/forms/d/e/1FAIpQLSds04nkD4ieQaX-r-BIWhW-h0sMKvM0bv3lGBooMr0mlWntfg/viewform?embedded=true" loading="lazy"></iframe>
-
-    <nav class="pager" aria-label="換頁">
-      <a class="prev" href="#/about"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>關於我們</b></a>
-      <a class="next" href="#/"><b>首頁<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a class="next" href="play/"><b>線上遊玩<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
     </nav>
   </div>
 </div>
@@ -861,11 +831,11 @@ const burst = (() => {
 
 /* ---------- 分頁切換：網址用 #/play 這種格式，可以直接分享某一頁 ---------- */
 const router = (() => {
-  const PAGES = { home:'舊巷尋跡', play:'玩法', route:'路線地圖', quiz:'探索者測驗', box:'禮盒內容', about:'關於我們', survey:'填問卷' };
+  const PAGES = { home:'舊巷尋跡', play:'玩法', route:'路線地圖', quiz:'探索者測驗', box:'禮盒內容', about:'關於我們' };
   /* 舊版單頁網址的錨點，導到對應的新分頁 */
   const ALIAS = { top:'home', why:'home', join:'home', try:'play', how:'play', route:'route', quiz:'quiz', offer:'box', compare:'box', partners:'about' };
   const pages = [...document.querySelectorAll('.page')];
-  const links = [...document.querySelectorAll('.nav ul a, .nav .cta, .tabbar a')];
+  const links = [...document.querySelectorAll('.nav ul a[href^="#"], .nav .cta[href^="#"], .tabbar a[href^="#"]')];
   const listeners = [];
   let current = null;
   function parse(h){
@@ -1067,12 +1037,6 @@ const router = (() => {
   render();
 })();
 
-/* 問卷頁第一次打開時才載入 Google 表單 */
-router.onChange(name => {
-  if(name !== 'survey') return;
-  const f = document.getElementById('surveyFrame');
-  if(f && !f.src) f.src = f.dataset.src;
-});
 
 router.start();
 </script>
