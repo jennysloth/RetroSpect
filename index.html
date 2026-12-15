@@ -367,6 +367,83 @@ footer img{width:34px;height:34px}
 .ig-link svg{width:20px;height:20px;flex:none}
 footer .f-ig{min-height:44px;color:var(--ink);font-weight:500;text-decoration:none;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
 footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
+/* 走訪紀錄影片 */
+.visit .head{max-width:none;margin-bottom:clamp(20px,3vw,32px)}
+.visit .film{margin:0;display:grid;gap:12px;max-width:960px}
+.visit video{display:block;width:100%;aspect-ratio:16/9;height:auto;background:#1F1712;border-radius:6px}
+.visit figcaption{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--ink-soft)}
+/* ===== 舊巷尋跡 設計系統 v2（主站） =====
+   一個紅、一種按鈕、零框框。去掉旋轉光圈、飄葉、跑馬燈、螢光筆、傾斜卡片和大陰影。 */
+:root{
+  --paper:#F3EBDD;--paper-2:#E9DDC8;--card:#FAF5EB;
+  --ink:#2A1C13;--ink-soft:#5B4636;--rule:#D6C5AA;
+  --brick:#9C2F22;--pin:#9C2F22;
+  --gold:#8A6414;--gold-ink:#D9A93C;--olive:#4F5F2C;--umber:#5B3A26;--indigo:#38536B;
+}
+body{line-height:1.85}
+/* 標籤：中文襯線小字，不用等寬英文大寫、不用前面那條短線 */
+.eyebrow,.page-head .no,.toc .no,.detail .stop,.r-body .kind,.price-tbd .kind,.p-col .kicker,.q-top,.box .tier,.visit figcaption,.map-legend,.pc-count{
+  font-family:var(--display)!important;text-transform:none!important;letter-spacing:.2em!important;font-weight:700!important}
+.eyebrow{color:var(--brick);font-size:13px}
+.eyebrow::before,.p-col .kicker::before{display:none}
+
+/* 按鈕：全部改成文字＋底線＋箭頭，沒有膠囊、沒有色塊 */
+.btn,.btn.brick,.btn.ghost{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  padding:0 0 4px!important;min-height:44px;color:var(--brick)!important;font:700 18px/1.4 var(--display)!important;letter-spacing:.12em;
+  border-bottom:2px solid currentColor!important;transform:none!important;gap:12px;align-self:flex-start}
+.btn::after{content:"→";font:400 18px system-ui;transition:transform .25s}
+.btn:hover::after{transform:translateX(6px)}
+.btn:hover{background:none!important;color:var(--ink)!important}
+.nav .cta{min-height:44px;font-size:15px!important;padding:0 0 2px!important;border-bottom-width:1.5px!important}
+.nav .cta::after{font-size:15px}
+.nav .cta[aria-current="page"]{color:var(--ink)!important}
+
+/* 首頁 hero：插畫拿掉旋轉虛線圈與漂浮；標題拿掉螢光筆；不要飄落葉 */
+.medallion .ring,.leaves{display:none!important}
+.medallion img{animation:none!important;filter:none!important;inset:0;width:100%;height:100%}
+.medallion:hover img{transform:none}
+.hero h1 .over::after{display:none}
+.hero h1 .over{color:var(--brick)}
+.facts b{font-weight:700}
+/* 跑馬燈改成靜態的一行店名 */
+.ticker{background:none;color:var(--ink);border-block:1px solid var(--rule)}
+.ticker .track{animation:none;width:auto;justify-content:center;flex-wrap:wrap}
+.ticker span{font-weight:700;font-size:clamp(15px,1.8vw,18px);letter-spacing:.15em;padding:16px 18px}
+.ticker span::after{width:5px;height:5px;background:var(--brick)}
+.ticker span:nth-child(n+6){display:none}
+/* 宣言區塊 */
+.manifesto{background:var(--ink)}
+.manifesto blockquote em{color:var(--gold-ink)}
+.manifesto .body{color:color-mix(in srgb,var(--on-ink) 85%,transparent)}
+.visit video{border-radius:0}
+
+/* 目錄：數字改襯線，hover 不再跳出大字 */
+.toc .glyph{display:none}
+.toc .no{color:var(--brick)}
+.toc .t b{font-weight:700}
+
+/* 大字標題粗細收斂，900 只留給首頁主標 */
+.page-head h1,.h2,.q-title,.detail h2,.r-body h2,.p-col h2,.pager b{font-weight:700}
+.page-head .ghost-glyph,.detail .glyph{opacity:.06}
+
+/* 去掉傾斜、圓角大卡片、大陰影，改用細線 */
+.postcard,.box{transform:none!important;box-shadow:0 0 0 1px var(--rule)!important;border-radius:2px}
+.postcard::before{border-color:var(--rule)}
+.map{border-radius:2px;box-shadow:0 0 0 1px var(--rule)}
+.cell{border-radius:0}.cell:hover{transform:none}
+.envelope{border-radius:0}
+.st{border-radius:0}
+.steps .n{-webkit-text-stroke:0;color:var(--c);font-weight:700;font-size:clamp(40px,4.5vw,52px)}
+.steps li{border-top-width:2px}
+.q-opt .k{border-radius:0;border:0;border-right:1px solid var(--rule);font-family:var(--display)}
+.q-opt:hover .k{background:none;color:var(--brick)}
+.q-opt:hover,.q-opt:focus-visible{background:none;padding-left:6px}
+.progress i{border-radius:0;height:3px}
+.q-bar{border-radius:0;height:2px}
+.pin .tag{border-radius:0}
+.tabbar a[aria-current="page"]{color:var(--brick)}
+.nav .cta{min-height:0!important;line-height:1.2!important}
+.nav .cta{align-self:center!important}
 </style>
 </head>
 <body>
@@ -426,12 +503,25 @@ footer .f-ig:hover{color:var(--brick);border-bottom-color:currentColor}
     </div>
   </section>
 
+    <section class="band visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="head reveal">
+        <div class="eyebrow">走訪紀錄</div>
+        <h2 class="h2" id="visitTitle">我們先走進去了</h2>
+      </div>
+      <figure class="film reveal">
+        <video controls playsinline preload="metadata" poster="media/visit-poster.jpg">
+          <source src="media/visit.mp4" type="video/mp4">
+        </video>
+      </figure>
+    </div>
+  </section>
+
   <section class="band">
     <div class="wrap">
       <section class="playcall reveal" style="margin-top:0;border-top:0;padding-top:0" aria-labelledby="homePlay">
         <div class="eyebrow">線上遊玩頁</div>
         <h2 class="h2" id="homePlay">邊走邊解鎖，一封未寄出的信</h2>
-        <p class="muted">到店找答案、回網頁作答，四站走完讀到那封信的最後一句。</p>
         <a class="btn brick" href="play/">開始線上尋跡</a>
       </section>
     </div>
